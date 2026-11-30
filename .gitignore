@@ -1,0 +1,32 @@
+# Environment & secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+
+# Private owner uploads & real UPI QR images (NEVER commit to public repo)
+backend/uploads/
+frontend/public/private-qr/
+*.qr.png
+*.qr.jpg
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
